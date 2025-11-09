@@ -1,0 +1,9 @@
+# Ignore VS Code state
+.vscode/
+
+# Ignore local build files
+build/
+*.bit
+*.bin
+*.o
+*.elf

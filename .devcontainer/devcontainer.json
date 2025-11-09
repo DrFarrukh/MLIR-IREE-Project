@@ -1,0 +1,19 @@
+{
+	"name": "MLIR-IREE-Compiler Environment",
+
+	// 1. Start with the same base image that WORKED
+	"image": "mcr.microsoft.com/devcontainers/python:3.11-bookworm",
+	
+	// 2. This command installs all the MLIR and IREE tools.
+	//    (Removed the one broken package name)
+	"postCreateCommand": "pip install iree-compiler iree-runtime iree-tools-tf mlir",
+
+	// 3. This auto-installs the MLIR extension
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"llvm-vs-code-extensions.vscode-mlir"
+			]
+		}
+	}
+}
